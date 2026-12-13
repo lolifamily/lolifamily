@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">lolifamily&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 41, Total Commits  (last year) : 362, Total PRs: 69, Total PRs Merged: 52, Merged PRs Percentage: 75.36, Total PRs Reviewed: 0, Total Issues: 65, Total Discussions Started: 2, Total Discussions Answered: 0, Contributed to (last year): 22</desc>
+        <desc id="descId">Total Stars Earned: 41, Total Commits  (last year) : 364, Total PRs: 69, Total PRs Merged: 53, Merged PRs Percentage: 76.81, Total PRs Reviewed: 0, Total Issues: 65, Total Discussions Started: 2, Total Discussions Answered: 0, Contributed to (last year): 22</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 122.24336511196707;
+        stroke-dashoffset: 122.15846484418265;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >362</text>
+      >364</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >52</text>
+      >53</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >75.36 %</text>
+      >76.81 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
